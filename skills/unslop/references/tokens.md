@@ -23,7 +23,7 @@ Starting values for each pass. When the project already has a good system, keep 
 
 ## Neutral ramps
 
-For apps and dashboards use graphite, or a ramp just as grey, for every surface. For landing pages pick the ramp whose tint matches the world in the direction. Warm suits paper, wood, food, craft and anything human. Ink suits night, sky, water and anything technical. You can tint your own ramp the same way, keeping saturation very low, so a surface never reads as a color on its own.
+For apps and dashboards use graphite, or warm or ink when the world in the direction leans that way, and keep any ramp you tint yourself just as grey. For landing pages pick the ramp whose tint matches the world in the direction, and you can tint it further. Warm suits paper, wood, food, craft and anything human. Ink suits night, sky, water and anything technical. You can tint your own ramp the same way, keeping saturation very low, so a surface never reads as a color on its own.
 
 ### Dark
 
@@ -36,7 +36,7 @@ For apps and dashboards use graphite, or a ramp just as grey, for every surface.
 | Hairline | primary text at 8% | primary text at 8% | primary text at 8% |
 | Primary text | #ededed | #efe9de | #eef0f5 |
 | Secondary text | #a1a1a6 | #aaa398 | #a3a9b8 |
-| Muted text and icons | #85858b | #8a847a | #7a8296 |
+| Muted text and icons | #8b8b91 | #928d83 | #7f879a |
 
 ### Light
 
@@ -48,11 +48,11 @@ For apps and dashboards use graphite, or a ramp just as grey, for every surface.
 | Hairline | primary text at 8% | primary text at 8% | primary text at 8% |
 | Primary text | #171717 | #1f1b16 | #111827 |
 | Secondary text | #525252 | #5e554a | #4b5565 |
-| Muted text and icons | #737373 | #7b7266 | #6b7487 |
+| Muted text and icons | #6e6e6e | #6f675c | #626b7c |
 
-Muted text is for meta and captions only and stays near 4.5 to 1 on its surface. Body text uses primary or secondary.
+Muted text is for meta and captions only. Every text role reaches at least 4.5 to 1 on every surface of its ramp, the raised one included, since inputs and active rows sit there. The values above do. If you tint your own ramp, check muted text on the raised surface, it fails there first. Body text uses primary or secondary.
 
-Semantic colors, toned to sit inside any ramp: positive #4cc38a on dark and #16a34a on light, negative #e5484d on dark and #dc2626 on light.
+Semantic colors, toned to sit inside any ramp and readable as text on every surface above: positive #4cc38a on dark and #166534 on light, negative #ec5d61 on dark and #b91c1c on light. Changes like `+12% vs last month` are text, so they need the same 4.5 to 1 as any other text.
 
 ## Accent
 
