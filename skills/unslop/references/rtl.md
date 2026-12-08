@@ -106,6 +106,12 @@ The direction, icon, mixed text and number rules above hold for Hebrew. Type, pu
 - No gradient, glow, outline or animation on scripture. It carries the screen through the type, the space around it and the paper it sits on.
 - The end of a verse is marked with ۝ (U+06DD) and its number in the digits of the screen, not with a glowing pill.
 
+## Checks
+
+- [ ] `dir` and `lang` set on the root, logical properties, the layout mirrored
+- [ ] Directional icons flipped, media controls and objects left as they are
+- [ ] Mixed text isolated, one digit system, zero letter spacing on Arabic
+
 ---
 
 Part of unslop by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0. Keep this credit in copies and adaptations.

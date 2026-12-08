@@ -29,6 +29,12 @@ Most CJK slop is a Latin screen with the words swapped. The type rules were made
 - A full sentence keeps its period even in a caption: a polite Korean sentence ending in 요 or 다, or a Japanese or Chinese sentence ending in 。. Labels, buttons and titles still have none.
 - Japanese and Chinese use full-width punctuation. Japanese and Traditional Chinese quote with corner brackets (、。「」), Simplified Chinese with curly quotes (，。“”‘’). Korean uses Latin punctuation. Do not mix the two on one screen.
 
+## Checks
+
+- [ ] `lang` set on the root
+- [ ] A family drawn for the script, and it actually loads
+- [ ] No italic, line breaking set for the script
+
 ---
 
 Part of unslop by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), CC BY 4.0. Keep this credit in copies and adaptations.

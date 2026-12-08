@@ -6,6 +6,7 @@ Starting values for each pass. When the project already has a good system, keep 
 
 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128
 
+- Padding by density: compact panels and sidebars around 16, cards 20 to 24, page edges 24 to 32
 - Inside a control: 4 to 12
 - Between related items, like rows in a list: 2 to 8
 - Between groups, like a label and its list or two cards: 12 to 24
